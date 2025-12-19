@@ -43,7 +43,7 @@ Install any missing components (Android Studio, SDKs, licenses, emulators).
 ### 2️⃣ Clone This Repository
 
 ```bash
-git clone https://github.com/rachaelkamau-15/flutter-beginner-toolkit.git
+git clone https://github.com/rachaelkamau-15/flutter-beginner-toolkit
 cd flutter-beginner-toolkit
 ```
 
@@ -151,5 +151,5 @@ Feel free to fork this project, submit PRs, or extend the app with additional wi
 
 ##  Author
 **Rachael Kamau**  
-Beginner Flutter Developer  
+Flutter Developer  
 Moringa School AI Capstone Project
